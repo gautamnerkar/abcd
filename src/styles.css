@@ -29,4 +29,5 @@ body {
   cursor: pointer;
 }
 .btn:active { transform: translateY(1px); }
+.welcome { color: #374151; margin: 0.5rem 0; }
 .hint { color: #6b7280; margin-top: 0.75rem }

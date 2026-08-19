@@ -5,7 +5,8 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>Live Button Count</h1>
+      <h1>Click Counter</h1>
+      <p className="welcome">Welcome! Press the button below to increase the counter.</p>
       <div className="counter">{count}</div>
       <button className="btn" onClick={() => setCount(c => c + 1)}>
         Press me
